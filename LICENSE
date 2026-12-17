@@ -1,0 +1,39 @@
+archlab-ledger
+Copyright 2026 The Bot Club Pty Ltd (ABN 99 695 980 226)
+
+This repository is dual-licensed by file type.
+
+1. Text, data and figures -- Creative Commons Attribution 4.0 International
+   (CC BY 4.0)
+
+   Applies to everything in this repository that is not covered by section 2,
+   including the preprint (preprint/), README and note files (*.md, *.txt),
+   campaign manifests, decisions and results (*.json), run logs (*.log), and
+   timestamp proofs (*.ots, *.tsr).
+
+   Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+   Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+   In short (the legal code governs; this summary is not a substitute for it):
+   you may share and adapt the material for any purpose, including
+   commercially, provided you give appropriate credit, provide a link to the
+   licence, and indicate if changes were made. No additional restrictions may
+   be applied that legally restrict others from doing anything the licence
+   permits.
+
+   Suggested attribution: "archlab-ledger, The Bot Club Pty Ltd,
+   https://github.com/thebotclub/archlab-ledger, CC BY 4.0".
+
+2. Code -- Apache License, Version 2.0
+
+   Applies to source code and scripts (*.py, *.sh), matching the licence of
+   the ArchLab Studio repository (https://github.com/thebotclub/archlab).
+   The full licence text is in LICENSE-APACHE, and at
+   https://www.apache.org/licenses/LICENSE-2.0
+
+Third-party material quoted or cited in this repository (for example,
+excerpts from other publications) remains under its own terms and is not
+relicensed by this file.
+
+Nothing in this file amends any ledger entry. The ledger is append-only;
+this licence applies to its contents as published.

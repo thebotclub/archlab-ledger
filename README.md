@@ -1,8 +1,12 @@
 # archlab-ledger — the evidence ledger for the window-provisioning paper
 
 This repository is the append-only pre-registration and results ledger behind
-*"Provisioning Recall: Windowed Attention Saturates Its Window, and How Much It
-Will Recall Can Be Predicted Before Any Training Result Exists"* ([ARXIV-LINK]).
+*"Provisioning Recall: Windowed Decay-Attention Saturates Its Window, and How
+Much It Will Recall Can Be Predicted Before Any Training Result Exists"* — the
+current preprint is in this repository
+([v0.5.15 PDF](preprint/archlab-preprint-v0.5.15.pdf),
+[Markdown](preprint/archlab-preprint-v0.5.15.md)); the arXiv link will be added
+here once one is assigned.
 If you arrived from the paper's Reproducibility section: this is the artifact it
 points at, and everything below is written for the reader who intends to check
 the claims rather than take them.
@@ -16,7 +20,10 @@ corrections are dated addenda, refuted claims stay in the record with their
 refutations, and voided campaigns keep their directories.
 
 Tooling derived from these results: [recallkit.ai](https://recallkit.ai)
-(`pip install recallkit-ai`).
+(PyPI name `recallkit-ai` reserved; toolkit release pending).
+
+Who runs this: the ledger is maintained by The Bot Club Pty Ltd
+(ABN 99 695 980 226), Melbourne, Australia — https://thebot.club.
 
 ## The honest inception disclosure, first
 
@@ -157,12 +164,22 @@ embarrassments would not be worth the name.
 
 ## Pointers
 
-- Paper: [ARXIV-LINK] — see its §3.4 (sealed protocol), §3.6 (the autonomous
+- Paper: [preprint v0.5.15](preprint/archlab-preprint-v0.5.15.pdf) (arXiv
+  link to follow once assigned) — see its §3.4 (sealed protocol), §3.6 (the autonomous
   protocol), Appendix C (superseded campaigns), and Reproducibility (whose
   inception wording this README mirrors).
-- Tooling: [recallkit.ai](https://recallkit.ai) — `pip install recallkit-ai`.
+- Tooling: [recallkit.ai](https://recallkit.ai) — PyPI name `recallkit-ai`
+  reserved; toolkit release pending.
   `provision.py` reproduces campaign `p1d`'s sealed predictions to float
   error; the probe reproduces the `p2c`/`p2d` instrument.
-- Competing interests: THE BOT CLUB PTY LTD has filed AU provisional patent
-  applications (2026906694, 2026906768) covering the provisioning method; the
-  paper discloses the same.
+- Competing interests: The Bot Club Pty Ltd has filed AU provisional patent
+  applications (2026906694, 2026906768, 2026907105) covering the provisioning
+  method and related measurement and conversion methods; the paper's
+  Competing interests section discloses the same.
+
+## Licence
+
+Text, data and figures are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); scripts (`*.py`,
+`*.sh`) are licensed under [Apache-2.0](LICENSE-APACHE), matching ArchLab
+Studio. See [LICENSE](LICENSE) for the exact split.
